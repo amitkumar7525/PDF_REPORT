@@ -1,0 +1,6 @@
+@PDF_REPORT_HostAddress = http://localhost:5273
+
+GET {{PDF_REPORT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
